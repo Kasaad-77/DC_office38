@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="512.0" prefWidth="599.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dc_office38.SystemSettingsView">
+    <children>
+        <Label fx:id="SystemSettingLabel" layoutX="29.0" layoutY="28.0" text="DC Office System Settings">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Label>
+        <Label fx:id="sessionTimeoutLabel" layoutX="75.0" layoutY="181.0" text="Session Timeout (Minutes):">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="sessionTimeoutTextField" layoutX="290.0" layoutY="178.0" prefWidth="210.0" promptText="Enter minutes" />
+        <Label fx:id="maxLoginLabel" layoutX="94.0" layoutY="226.0" text="Max Login Attempts:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="maxLoginAttemptsTextField" layoutX="290.0" layoutY="223.0" prefWidth="210.0" promptText="Enter max attempts" />
+        <Label fx:id="passwordExpiryLabel" layoutX="86.0" layoutY="271.0" text="Password Expiry (Days):">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="passwordExpiryDaysTextField" layoutX="290.0" layoutY="268.0" prefWidth="210.0" promptText="Enter expiry days" />
+        <Button fx:id="saveSettingsButton" layoutX="178.0" layoutY="350.0" mnemonicParsing="false" onAction="#saveSettingsButtonOnAction" prefHeight="32.0" prefWidth="130.0" style="-fx-background-color: #0275d8; -fx-text-fill: white;" text="Save Settings">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+        <Button fx:id="backButton" layoutX="331.0" layoutY="350.0" mnemonicParsing="false" onAction="#backButtonOnAction" prefHeight="32.0" prefWidth="90.0" style="-fx-background-color: #d3d3d3;" text="Back" />
+        <Label fx:id="outputLabel" alignment="CENTER" layoutX="50.0" layoutY="421.0" prefHeight="30.0" prefWidth="500.0" style="-fx-background-color: #d3d3d3;" text="Status" />
+    </children>
+</AnchorPane>

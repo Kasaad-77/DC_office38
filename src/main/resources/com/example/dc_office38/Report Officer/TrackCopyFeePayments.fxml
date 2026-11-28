@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="487.0" prefWidth="604.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dc_office38.TrackCopyFeePayments">
+    <children>
+        <Label fx:id="trackCopyFeePaymentsLabel" layoutX="21.0" layoutY="23.0" prefHeight="34.0" prefWidth="240.0" text="Track Copy Fee Payments">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Label>
+
+        <Label fx:id="challanNoLabel" layoutX="47.0" layoutY="75.0" prefHeight="19.0" prefWidth="144.0" text="Challan / Receipt No:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="challanNoTextField" layoutX="45.0" layoutY="98.0" prefHeight="28.0" prefWidth="231.0" promptText="Enter challan or receipt no" />
+
+        <Label fx:id="applicantNameLabel" layoutX="315.0" layoutY="75.0" prefHeight="19.0" prefWidth="113.0" text="Applicant Name:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="applicantNameTextField" layoutX="315.0" layoutY="98.0" prefHeight="28.0" prefWidth="231.0" promptText="Enter applicant name" />
+
+        <Label fx:id="totalFeeLabel" layoutX="45.0" layoutY="150.0" prefHeight="19.0" prefWidth="144.0" text="Total Copy Fee (BDT):">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="totalFeeTextField" layoutX="45.0" layoutY="173.0" prefHeight="28.0" prefWidth="223.0" promptText="Enter total fee" />
+
+        <Label fx:id="paidAmountLabel" layoutX="315.0" layoutY="150.0" prefHeight="19.0" prefWidth="133.0" text="Paid Amount (BDT):">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="paidAmountTextField" layoutX="315.0" layoutY="173.0" prefHeight="28.0" prefWidth="231.0" promptText="Enter paid amount" />
+
+        <Button fx:id="trackPaymentButton" layoutX="149.0" layoutY="290.0" mnemonicParsing="false" onAction="#trackPaymentButtonOnAction" prefHeight="34.0" prefWidth="133.0" style="-fx-background-color: #0275d8; -fx-text-fill: white;" text="Track Payment">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+        <Button fx:id="clearButton" layoutX="300.0" layoutY="290.0" mnemonicParsing="false" onAction="#clearButtonOnAction" prefHeight="34.0" prefWidth="64.0" style="-fx-background-color: #d3d3d3;" text="Clear" />
+        <Button fx:id="backButton" layoutX="382.0" layoutY="290.0" mnemonicParsing="false" onAction="#backButtonOnAction" prefHeight="34.0" prefWidth="64.0" style="-fx-background-color: #d3d3d3;" text="Back" />
+
+        <Label fx:id="outputLabel" alignment="CENTER" layoutX="45.0" layoutY="349.0" prefHeight="68.0" prefWidth="510.0" style="-fx-background-color: #d3d3d3;" text="Enter challan and fee details above to track payment." wrapText="true" />
+    </children>
+</AnchorPane>
