@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="489.0" prefWidth="637.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dc_office38.ViewCreateUserAccount">
+    <children>
+        <Label fx:id="createUserAccountLabel" layoutX="28.0" layoutY="28.0" prefHeight="30.0" prefWidth="202.0" text="Create User Account">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Label>
+
+        <Label fx:id="fullNameLabel" layoutX="28.0" layoutY="90.0" prefHeight="21.0" prefWidth="75.0" text="Full Name :">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="fullNameTextField" layoutX="182.0" layoutY="87.0" prefHeight="25.0" prefWidth="194.0" promptText="Enter Full Name" />
+
+        <Label fx:id="officialIdLabel" layoutX="28.0" layoutY="126.0" prefHeight="21.0" prefWidth="75.0" text="Official ID :">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="officialIdTextField" layoutX="182.0" layoutY="123.0" prefHeight="21.0" prefWidth="194.0" promptText="Enter ID" />
+
+        <Label fx:id="roleLabel" layoutX="28.0" layoutY="162.0" prefHeight="21.0" prefWidth="69.0" text="Role        :">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <ComboBox fx:id="roleComboBox" layoutX="182.0" layoutY="159.0" prefHeight="25.0" prefWidth="194.0" promptText="Select user role" />
+
+        <Label fx:id="emailLabel" layoutX="28.0" layoutY="198.0" prefHeight="21.0" prefWidth="69.0" text="Email       :">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="emailTextField" layoutX="182.0" layoutY="195.0" prefHeight="21.0" prefWidth="194.0" promptText="Enter email address" />
+
+        <Label fx:id="mobileLabel" layoutX="28.0" layoutY="234.0" prefHeight="21.0" prefWidth="69.0" text="Phone     :">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="mobileTextField" layoutX="182.0" layoutY="231.0" prefHeight="25.0" prefWidth="194.0" promptText="Enter mobile number" />
+
+        <Label fx:id="passwordLabel" layoutX="28.0" layoutY="270.0" prefHeight="21.0" prefWidth="75.0" text="Password :">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="tempPasswordTextField" layoutX="182.0" layoutY="267.0" prefHeight="25.0" prefWidth="194.0" promptText="Enter temporary password" />
+
+        <Button fx:id="saveAccountButton" layoutX="174.0" layoutY="325.0" mnemonicParsing="false" onAction="#SaveAccount" prefHeight="30.0" prefWidth="115.0" style="-fx-background-color: #0275d8; -fx-text-fill: white;" text="Save Account">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+        <Button fx:id="backButton" layoutX="310.0" layoutY="325.0" mnemonicParsing="false" onAction="#handleBack" prefHeight="30.0" prefWidth="75.0" style="-fx-background-color: #d3d3d3;" text="Back" />
+
+        <Label fx:id="statusLabel" alignment="CENTER" layoutX="37.0" layoutY="435.0" prefHeight="30.0" prefWidth="545.0" style="-fx-background-color: #d3d3d3;" text="Status" wrapText="true" />
+    </children>
+</AnchorPane>
