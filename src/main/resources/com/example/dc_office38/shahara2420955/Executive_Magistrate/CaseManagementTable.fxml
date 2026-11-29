@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="479.0" prefWidth="634.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dc_office38.shahara2420955.Controller.executive_magistrate.CaseManagementTableControllerView">
+   <children>
+      <Label layoutX="187.0" layoutY="30.0" prefHeight="39.0" prefWidth="205.0" text="  Case Management Table">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Label>
+      <TextField fx:id="caseidtextfield" layoutX="62.0" layoutY="91.0" />
+      <Text layoutX="14.0" layoutY="108.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Case ID:" />
+      <Text layoutX="14.0" layoutY="149.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Case Title:" />
+      <TextField fx:id="casetitletextfield" layoutX="77.0" layoutY="132.0" />
+      <Text layoutX="252.0" layoutY="100.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Defendant:" />
+      <TextField fx:id="defendanttextfield" layoutX="318.0" layoutY="82.0" />
+      <Text layoutX="270.0" layoutY="137.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Status:" />
+      <TextField fx:id="statustextfield" layoutX="318.0" layoutY="120.0" />
+      <Button layoutX="41.0" layoutY="175.0" mnemonicParsing="false" onAction="#AddViewButton" text="Add View Button" />
+      <Button layoutX="226.0" layoutY="175.0" mnemonicParsing="false" onAction="#AddUpdateButton" text="Add Update Button" />
+      <Button layoutX="416.0" layoutY="175.0" mnemonicParsing="false" onAction="#AddSearchButton" text="Add Search Button" />
+      <TableView fx:id="tableview" layoutX="14.0" layoutY="265.0" prefHeight="200.0" prefWidth="620.0">
+        <columns>
+          <TableColumn fx:id="caseidcol" prefWidth="139.2000150680542" text="Case ID" />
+          <TableColumn fx:id="casetitlecol" prefWidth="155.19993591308594" text="Case Title" />
+            <TableColumn fx:id="defendantcol" prefWidth="168.00006103515625" text="Defendant" />
+            <TableColumn fx:id="statuscol" prefWidth="159.20001220703125" text="Status" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
