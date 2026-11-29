@@ -19,7 +19,7 @@
                 <Font name="System Bold" size="13.0" />
             </font>
         </Label>
-        <TextField fx:id="documentIdTextField" layoutX="30.0" layoutY="90.0" prefHeight="28.0" prefWidth="533.0" promptText="Enter document or file ID (e.g., DOC-2026-312)" />
+        <TextField fx:id="documentIdTextField" layoutX="30.0" layoutY="90.0" prefHeight="28.0" prefWidth="533.0" promptText=" Enter document or file ID" />
 
         <Label fx:id="recordRoomLabel" layoutX="30.0" layoutY="135.0" prefHeight="19.0" prefWidth="152.0" text="Record Room :">
             <font>
