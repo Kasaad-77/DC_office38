@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="ownershipdatetextfield" prefHeight="486.0" prefWidth="636.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dc_office38.shahara2420955.Controller.land_officer.LandOwnershipDetailsControllerView">
+   <children>
+      <Label layoutX="187.0" layoutY="31.0" text="Land Ownership Details">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Text layoutX="31.0" layoutY="92.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Land Id:" />
+      <TextField fx:id="landidtextfield" layoutX="79.0" layoutY="75.0" />
+      <Text layoutX="300.0" layoutY="92.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Owner Name:" />
+      <TextField fx:id="ownernametextfield" layoutX="384.0" layoutY="75.0" />
+      <Text layoutX="41.0" layoutY="144.0" strokeType="OUTSIDE" strokeWidth="0.0" text="National ID:" />
+      <TextField fx:id="nationalidtextfield" layoutX="113.0" layoutY="127.0" />
+      <Text layoutX="314.0" layoutY="144.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Ownership Date:" />
+      <TextField fx:id="ownershipdatetextfield" layoutX="408.0" layoutY="127.0" />
+      <Button layoutX="72.0" layoutY="187.0" mnemonicParsing="false" onAction="#saveButton" text="Save" />
+      <Button layoutX="229.0" layoutY="187.0" mnemonicParsing="false" onAction="#updatebutton" text="Update" />
+      <TableView fx:id="tableview" layoutX="5.0" layoutY="272.0" prefHeight="200.0" prefWidth="630.0">
+        <columns>
+          <TableColumn fx:id="landidcol" prefWidth="137.59998178482056" text="Land ID" />
+          <TableColumn fx:id="ownernamecol" prefWidth="146.4000244140625" text="Owner Name" />
+            <TableColumn fx:id="nationalidcol" prefWidth="172.800048828125" text="National ID" />
+            <TableColumn fx:id="ownershipdatecol" prefWidth="174.39993286132812" text="Ownership Date" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
