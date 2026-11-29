@@ -1,9 +1,12 @@
 package com.example.dc_office38;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
+
+import java.util.ArrayList;
 
 public class SendNotificationView {
     @javafx.fxml.FXML
@@ -30,6 +33,13 @@ public class SendNotificationView {
     private Label messageLabel;
     @javafx.fxml.FXML
     private Button sendNotificationButton;
+
+    ArrayList<String> sentNotificationsList = new ArrayList<>();
+
+    @FXML
+    public void initialize() {
+        outputLabel.setText("Fill in all fields above to send a system notification.");
+    }
 
     @javafx.fxml.FXML
     public void sendNotificationButtonOnAction(ActionEvent actionEvent) {
