@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="509.0" prefWidth="597.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dc_office38.SearchRecordArchivesView">
+    <children>
+        <Label fx:id="searchArchivesTitleLabel" layoutX="20.0" layoutY="14.0" text="Search Record Archives">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Label>
+        <Label fx:id="subtitleLabel" layoutX="25.0" layoutY="48.0" prefHeight="19.0" prefWidth="353.0" text="Locate historical land deeds, khatian volumes, and closed case files" />
+
+        <Label fx:id="searchKeywordLabel" layoutX="25.0" layoutY="82.0" prefHeight="19.0" prefWidth="199.0" text="Record / Khatian / Case No:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="recordQueryTextField" layoutX="25.0" layoutY="105.0" prefHeight="32.0" prefWidth="405.0" />
+        <Button fx:id="searchRecordButton" layoutX="455.0" layoutY="105.0" mnemonicParsing="false" onAction="#searchRecordButtonOnAction" prefHeight="32.0" prefWidth="120.0" style="-fx-background-color: #0275d8; -fx-text-fill: white;" text="Search Archive">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+
+        <Label fx:id="mouzaFilterLabel" layoutX="25.0" layoutY="155.0" prefHeight="19.0" prefWidth="154.0" text="Mouza / Upazila Filter:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="mouzaNameTextField" layoutX="25.0" layoutY="177.0" prefHeight="25.0" prefWidth="321.0" />
+
+        <Label fx:id="archiveYearLabel" layoutX="380.0" layoutY="155.0" prefHeight="19.0" prefWidth="88.0" text="Record Year:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="archiveYearTextField" layoutX="380.0" layoutY="177.0" prefHeight="25.0" prefWidth="169.0" />
+
+        <Label fx:id="resultHeaderLabel" layoutX="26.0" layoutY="224.0" prefHeight="19.0" prefWidth="145.0" text="Archive Search Result:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <Label fx:id="outputLabel" alignment="TOP_LEFT" layoutX="25.0" layoutY="250.0" prefHeight="115.0" prefWidth="545.0" style="-fx-background-color: #d3d3d3; -fx-padding: 12;" text="Enter a record number and year above to locate its archive shelf." wrapText="true" />
+
+        <Button fx:id="clearSearchButton" layoutX="25.0" layoutY="440.0" mnemonicParsing="false" onAction="#clearSearchButtonOnAction" prefHeight="30.0" prefWidth="105.0" style="-fx-background-color: #d3d3d3;" text="Reset Search" />
+        <Button fx:id="backButton" layoutX="490.0" layoutY="395.0" mnemonicParsing="false" onAction="#backButtonOnAction" prefHeight="30.0" prefWidth="70.0" style="-fx-background-color: #d3d3d3;" text="Back" />
+    </children>
+</AnchorPane>

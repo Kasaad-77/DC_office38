@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dc_office38.shahara2420955.Controller.land_officer.LandApplicationTableControllerView">
+   <children>
+      <Label layoutX="193.0" layoutY="33.0" text="Land Application Table">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Text layoutX="38.0" layoutY="107.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Application ID:" />
+      <TextField fx:id="applicationidtextfield" layoutX="125.0" layoutY="89.0" />
+      <Text layoutX="66.0" layoutY="141.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Applicant Name:" />
+      <TextField fx:id="applicantnametextfield" layoutX="162.0" layoutY="124.0" />
+      <Text layoutX="364.0" layoutY="99.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Date:" />
+      <DatePicker fx:id="datedatepicker" layoutX="400.0" layoutY="82.0" />
+      <Button layoutX="344.0" layoutY="123.0" mnemonicParsing="false" onAction="#approveButton" text="Approve" />
+      <Button layoutX="439.0" layoutY="131.0" mnemonicParsing="false" onAction="#rejectButton" text="Reject" />
+      <TableView fx:id="tableview" layoutY="188.0" prefHeight="211.0" prefWidth="600.0">
+        <columns>
+          <TableColumn fx:id="applicationidcol" prefWidth="190.4000244140625" text="Application ID" />
+          <TableColumn fx:id="applicantnamecol" prefWidth="198.39996337890625" text="Applicant Name" />
+            <TableColumn fx:id="datecol" prefWidth="212.0" text="Date" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

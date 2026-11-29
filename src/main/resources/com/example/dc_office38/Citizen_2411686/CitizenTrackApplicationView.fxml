@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="420.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cse213_group38_dcoffice.KhondokerAbdullah_2411686.Controller.citizen_Controller.CitizenTrackApplicationController">
+   <children>
+      <Label layoutX="30.0" layoutY="20.0" text="Track Application Status">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="30.0" layoutY="75.0" text="Enter Application ID:" />
+      <TextField fx:id="appIdTextField" layoutX="175.0" layoutY="71.0" prefWidth="200.0" promptText="e.g. APP-101" />
+      <Button layoutX="395.0" layoutY="71.0" mnemonicParsing="false" onAction="#checkStatusOnAction" prefWidth="120.0" text="Check Status" />
+
+      <Label fx:id="statusBadgeLabel" layoutX="30.0" layoutY="120.0" prefWidth="520.0" text="Current Status: -">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="detailsOutputArea" editable="false" layoutX="30.0" layoutY="155.0" prefHeight="190.0" prefWidth="540.0" />
+      <Button layoutX="30.0" layoutY="365.0" mnemonicParsing="false" onAction="#backOnAction" prefWidth="90.0" text="Back" />
+   </children>
+</AnchorPane>

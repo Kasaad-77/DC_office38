@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="430.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cse213_group38_dcoffice.KhondokerAbdullah_2411686.Controller.ACLand_controller.ACLandDashboardController">
+   <children>
+      <Label layoutX="30.0" layoutY="20.0" text="Assistant Commissioner (Land) Dashboard">
+         <font>
+            <Font name="System Bold" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="welcomeLabel" layoutX="30.0" layoutY="58.0" prefWidth="480.0" text="Welcome, AC (Land)" />
+      <Button layoutX="525.0" layoutY="22.0" mnemonicParsing="false" onAction="#logoutOnAction" prefHeight="30.0" prefWidth="85.0" text="Log Out" />
+
+      <Button layoutX="40.0" layoutY="115.0" mnemonicParsing="false" onAction="#registerCitizenOnAction" prefHeight="42.0" prefWidth="260.0" text="Goal 2: Register a Citizen" />
+      <Button layoutX="340.0" layoutY="115.0" mnemonicParsing="false" onAction="#searchCitizenOnAction" prefHeight="42.0" prefWidth="260.0" text="Goal 3 &amp; 4: Search / View Citizen" />
+
+      <Button layoutX="40.0" layoutY="180.0" mnemonicParsing="false" onAction="#reviewVerifyApplicationsOnAction" prefHeight="42.0" prefWidth="260.0" text="Goal 5 &amp; 6: Review &amp; Verify Apps" />
+      <Button layoutX="340.0" layoutY="180.0" mnemonicParsing="false" onAction="#updateApplicationStatusOnAction" prefHeight="42.0" prefWidth="260.0" text="Goal 7: Update Application Status" />
+
+      <Button layoutX="40.0" layoutY="245.0" mnemonicParsing="false" onAction="#searchFilterApplicationsOnAction" prefHeight="42.0" prefWidth="560.0" text="Goal 8: Search &amp; View All Applications (TableView)" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="470.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cse213_group38_dcoffice.KhondokerAbdullah_2411686.Controller.citizen_Controller.CitizenApplyServiceController">
+   <children>
+      <Label layoutX="30.0" layoutY="20.0" text="Apply for a DC Office Service">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="30.0" layoutY="70.0" text="Select Service:" />
+      <ComboBox fx:id="serviceComboBox" layoutX="180.0" layoutY="66.0" onAction="#serviceSelectedOnAction" prefWidth="350.0" promptText="Choose Service" />
+      <Label fx:id="feeInfoLabel" layoutX="180.0" layoutY="98.0" prefWidth="420.0" text="Applicable Fee: -" />
+
+      <Label layoutX="30.0" layoutY="135.0" text="Applicant Name:" />
+      <TextField fx:id="applicantNameField" layoutX="180.0" layoutY="131.0" prefWidth="350.0" />
+
+      <Label layoutX="30.0" layoutY="175.0" text="Contact Phone:" />
+      <TextField fx:id="contactPhoneField" layoutX="180.0" layoutY="171.0" prefWidth="350.0" />
+
+      <Label layoutX="30.0" layoutY="215.0" text="Application Details:" />
+      <TextArea fx:id="detailsTextArea" layoutX="180.0" layoutY="215.0" prefHeight="90.0" prefWidth="350.0" promptText="Enter Mouza, Khatian, Plot No, or specific details..." />
+
+      <Label layoutX="30.0" layoutY="325.0" text="Supporting Document:" />
+      <Button layoutX="180.0" layoutY="321.0" mnemonicParsing="false" onAction="#chooseDocumentOnAction" text="Choose File" />
+      <Label fx:id="uploadedFileLabel" layoutX="275.0" layoutY="325.0" prefWidth="300.0" text="No file selected" />
+
+      <Button layoutX="180.0" layoutY="380.0" mnemonicParsing="false" onAction="#submitApplicationOnAction" prefHeight="34.0" prefWidth="170.0" text="Submit Application" />
+      <Button layoutX="30.0" layoutY="415.0" mnemonicParsing="false" onAction="#backOnAction" prefWidth="90.0" text="Back" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="479.0" prefWidth="599.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.dc_office38.MonthlyReportView">
+    <children>
+        <Label fx:id="monthlyReportLabel" layoutX="25.0" layoutY="23.0" prefHeight="25.0" prefWidth="264.0" text="Generate Monthly Report">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Label>
+        <Label fx:id="reportMonthYearLabel" layoutX="31.0" layoutY="73.0" prefHeight="19.0" prefWidth="159.0" text="Report Month and Year:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="reportMonthTextField" layoutX="209.0" layoutY="70.0" prefHeight="25.0" prefWidth="203.0" promptText="Enter month and year" />
+        <Label fx:id="departmentLabel" layoutX="31.0" layoutY="118.0" prefHeight="19.0" prefWidth="159.0" text="Department / Section:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="sectionNameTextField" layoutX="209.0" layoutY="115.0" prefHeight="19.0" prefWidth="203.0" promptText=" Enter Section" />
+        <Label fx:id="totalClassLabel" layoutX="31.0" layoutY="150.0" prefHeight="19.0" prefWidth="159.0" text="Total Cases Processed:">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="casesProcessedTextField" layoutX="209.0" layoutY="147.0" prefHeight="25.0" prefWidth="203.0" promptText="Enter total processed count" />
+        <Label fx:id="totalFeeLabel" layoutX="31.0" layoutY="185.0" prefHeight="19.0" prefWidth="167.0" text="Total Fee Collected (BDT):">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Label>
+        <TextField fx:id="totalFeeCollectedTextField" layoutX="209.0" layoutY="182.0" prefHeight="25.0" prefWidth="203.0" promptText="Enter total fee amount" />
+        <Button fx:id="generateMonthlyReportButton" layoutX="139.0" layoutY="362.0" mnemonicParsing="false" onAction="#generateMonthlyReportButtonOnAction" prefHeight="32.0" prefWidth="203.0" style="-fx-background-color: #0275d8; -fx-text-fill: white;" text="Generate Monthly Report">
+            <font>
+                <Font name="System Bold" size="13.0" />
+            </font>
+        </Button>
+        <Button fx:id="backButton" layoutX="356.0" layoutY="362.0" mnemonicParsing="false" onAction="#backButtonOnAction" prefHeight="32.0" prefWidth="69.0" style="-fx-background-color: #d3d3d3;" text="Back" />
+        <Label fx:id="outputLabel" alignment="CENTER" layoutX="50.0" layoutY="419.0" prefHeight="30.0" prefWidth="500.0" style="-fx-background-color: #d3d3d3;" />
+    </children>
+</AnchorPane>

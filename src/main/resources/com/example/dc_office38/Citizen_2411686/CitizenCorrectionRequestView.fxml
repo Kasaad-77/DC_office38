@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="430.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.cse213_group38_dcoffice.KhondokerAbdullah_2411686.Controller.citizen_Controller.CitizenCorrectionRequestController">
+   <children>
+      <Label layoutX="30.0" layoutY="20.0" text="Request Correction or Reconsideration">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="30.0" layoutY="72.0" text="Select Application:" />
+      <ComboBox fx:id="applicationComboBox" layoutX="180.0" layoutY="68.0" prefWidth="350.0" />
+
+      <Label layoutX="30.0" layoutY="115.0" text="Request Type:" />
+      <ComboBox fx:id="requestTypeComboBox" layoutX="180.0" layoutY="111.0" prefWidth="350.0" />
+
+      <Label layoutX="30.0" layoutY="158.0" text="Explanation / Reason:" />
+      <TextArea fx:id="explanationTextArea" layoutX="180.0" layoutY="158.0" prefHeight="110.0" prefWidth="350.0" />
+
+      <Label layoutX="30.0" layoutY="285.0" text="Supporting Evidence:" />
+      <Button layoutX="180.0" layoutY="281.0" mnemonicParsing="false" onAction="#uploadEvidenceOnAction" text="Attach File" />
+      <Label fx:id="evidenceLabel" layoutX="270.0" layoutY="285.0" prefWidth="260.0" text="Optional" />
+
+      <Button layoutX="180.0" layoutY="335.0" mnemonicParsing="false" onAction="#submitRequestOnAction" prefHeight="34.0" prefWidth="160.0" text="Submit Request" />
+      <Button layoutX="30.0" layoutY="375.0" mnemonicParsing="false" onAction="#backOnAction" prefWidth="90.0" text="Back" />
+   </children>
+</AnchorPane>
