@@ -1,5 +1,6 @@
 package com.example.dc_office38;
 
+import javafx.collections.FXCollections;
 import javafx.event.ActionEvent;
 import javafx.scene.control.*;
 
@@ -28,6 +29,7 @@ public class SystemLogsView {
     private Label statusLabel;
     @javafx.fxml.FXML
     private TableView logsTableView;
+
 
     @javafx.fxml.FXML
     public void handleBack(ActionEvent actionEvent) {
